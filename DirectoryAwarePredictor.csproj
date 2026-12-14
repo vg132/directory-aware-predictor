@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>DirectoryAwarePredictor</AssemblyName>
+    <RootNamespace>DirectoryAwarePredictor</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Binary module loads inside pwsh; do not ship SDK/runtime dependencies -->
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.PowerShell.SDK" Version="7.6.11" PrivateAssets="all" ExcludeAssets="runtime" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Update="DirectoryAwarePredictor.psd1">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+</Project>
